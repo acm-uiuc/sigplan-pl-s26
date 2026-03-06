@@ -1,0 +1,6 @@
+(executable
+ (public_name main)
+ (name main)
+ (libraries sigplan_pl_s26))
+
+(ocamllex lexer)
