@@ -1,0 +1,8 @@
+let x be 5
+if x is 5 begin
+  change x to 10
+end
+funct main takes nothing returns intu4 begin
+  let y be call some_funct with x as z
+  return y
+end

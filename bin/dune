@@ -4,3 +4,4 @@
  (libraries sigplan_pl_s26))
 
 (ocamllex lexer)
+(menhir (modules parser))

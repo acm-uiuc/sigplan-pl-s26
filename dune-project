@@ -1,4 +1,5 @@
 (lang dune 3.20)
+(using menhir 3.0)
 
 (name sigplan_pl_s26)
 
@@ -19,7 +20,7 @@
  (name sigplan_pl_s26)
  (synopsis "A short synopsis")
  (description "A longer description")
- (depends ocaml)
+ (depends ocaml menhir)
  (tags
   ("add topics" "to describe" your project)))
 
